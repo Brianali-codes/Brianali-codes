@@ -15,7 +15,7 @@ Information Technology undergraduate and mobile software engineer specializing i
   </a>
 </p>
 
-### Primary Skill Matrix
+### My Skills
 * **Languages & Frameworks:** TypeScript, JavaScript (ES6+), Python, React Native, Expo, React, Next.js, Node.js, HTML5, CSS3/Sass.
 * **UI/UX & Styling Systems:** Tailwind CSS, NativeWind, Material UI (MUI), Styled Components, React Native Paper, Framer Motion.
 * **Architecture & State Management:** Redux Toolkit, Context API, Async Storage, RESTful API Integration, Serverless Client Architecture.
