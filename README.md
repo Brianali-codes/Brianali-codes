@@ -4,17 +4,6 @@
 
 Information Technology undergraduate and mobile software engineer specializing in cross-platform Android application engineering, serverless system architectures, and client-side performance optimization. Focused on delivering privacy-first, zero-telemetry software with modern frontend design systems.
 
-
-
-
-## Languages, Tools and Technologies
-
-<p align="start">
-  <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=react,css,html,javascript,nodejs,typescript,tailwindcss,materialui,git,vite,python,nextjs,reactbootstrap,netlify,mysql,supabase,framer,tauri,arch,mongodb,canva,postman,vscode,webpack,markdown,styledcomponents,devto,stackoverflow,notion,jest" alt="Tech Stack Icons" />
-  </a>
-</p>
-
 ### My Skills
 * **Languages & Frameworks:** TypeScript, JavaScript (ES6+), Python, React Native, Expo, React, Next.js, Node.js, HTML5, CSS3/Sass.
 * **UI/UX & Styling Systems:** Tailwind CSS, NativeWind, Material UI (MUI), Styled Components, React Native Paper, Framer Motion.
@@ -78,7 +67,7 @@ Get it <a href="https://frappgiveaways.vercel.app" target="_blank">here</a>
 <p align="left">
   <a href="https://github.com/brianali-codes/shiori"><img src="https://img.shields.io/github/downloads/brianali-codes/shiori/total.svg" alt="Github All Releases" /></a>
   <a href="https://choosealicense.com/licenses/mit/"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT License" /></a>
-  <img src="https://img.shields.io/badge/Latest_version-v1.1.6-green" alt="Latest Version v1.1.6"/>
+  <img src="https://img.shields.io/badge/Latest_version-v1.1.6-green" alt="Latest Version v1.2.0"/>
 </p>
 
 #### Architecture & Technical Overview
@@ -95,4 +84,32 @@ Designed around modern UI guidelines, Shiori features Google Pixel-inspired vect
 <p>A modern React Native mobile application for discovering and using beautiful wallpapers powered by the Wallhaven API. </p>
   
 Get it <a href="https://shiori.framer.website" target="_blank">here</a>
+
+### Nebula (Ambient Soundscape & Focus Studio)
+
+<p align="left">
+  <img width="48" height="48" alt="Nebula Logo" src="https://github.com/user-attachments/assets/9c163f48-c812-409e-a809-b6bc64353440"  />
+  <a href="https://ko-fi.com/brianalicodes" target="_blank">
+    <img height="48" alt="Support on Ko-fi" src="https://github.com/user-attachments/assets/5eadacfb-c20e-48d9-b592-a306c96e5833" />
+  </a>
+</p>
+
+<p align="left">
+  <a href="https://github.com/Brianali-codes/Nebula"><img src="https://img.shields.io/github/downloads/Brianali-codes/Nebula/total.svg" alt="Github All Releases" /></a>
+  <a href="https://github.com/Brianali-codes/Nebula/releases/latest"><img src="https://img.shields.io/badge/Platform-Android%20(arm64--v8a)-blue.svg" alt="Platform Android arm64-v8a" /></a>
+  <a href="https://github.com/Brianali-codes/Nebula/releases/latest"><img src="https://img.shields.io/github/v/release/Brianali-codes/Nebula?label=Latest_version&color=green" alt="Latest Version" /></a>
+</p>
+
+#### Architecture & Technical Overview
+Nebula is an offline-first Android mobile application engineered with React Native 0.88, Expo SDK 58, and TypeScript. It unifies a 64-layer gapless ambient and ASMR soundscape mixer, a Pomodoro and sleep timer studio, and an OLED Always-On Display (Zen Mode) into a local-only environment free of ads, accounts, subscriptions, and telemetry.
+
+The client architecture leverages `expo-audio` for native Android foreground media playback (with Web Audio API fallback on web) and AsyncStorage for strictly on-device persistence. Production builds target `arm64-v8a` through EAS Build with R8 minification and resource shrinking, while in-app updates read a static `latest.json` manifest over GitHub's CDN to avoid API rate limits.
+
+#### Engineering Highlights
+- **Lazy-Loading Multi-Channel Audio Engine:** Instantiates native audio players only when a layer's volume rises above `0` and releases them when muted, keeping memory overhead low across 64 bundled `.m4a` tracks, custom user audio uploads, and Organic Breathe wave modulation.
+- **Zero-Telemetry Offline Architecture:** Persists custom mixes, 15 dark themes, 7-day listening and sleep analytics, and JSON backup exports locally while explicitly blocking `RECORD_AUDIO`, location, and contacts permissions.
+- **Foreground Playback & Studio Timer Pipeline:** Combines Android foreground audio services, lock-screen media controls, and haptic tactile faders with a 41-tick rotary Pomodoro and sleep dial featuring break audio ducking and configurable fade-outs.
+- **OLED Always-On Display & Automated CDN Releases:** Renders 30 bedside clock faces with hardware brightness dimming and 60-second pixel-shift burn-in protection, paired with a GitHub Actions-maintained `latest.json` update checker that fails silently offline.
+
+Get it <a href="https://nebulasounds.netlify.app" target="_blank">here</a>
 
